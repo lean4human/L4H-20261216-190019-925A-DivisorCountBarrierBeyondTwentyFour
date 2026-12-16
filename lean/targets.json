@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-190019-925A-DivisorCountBarrierBeyondTwentyFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "492fc594ab8b46a5b22967f5cf1b4e4702f9c490f0fb8b40f2a36a836a98e524",
+      "source": {
+        "revision": "67f59555211a4109ee2d5790a6ca8153dfd3fff3",
+        "path": "README.md",
+        "sha256": "2c1e09c897d7062c4a40615863ebbb951d329aed4683acabc1fd98357530e382",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Section 1, printed p. 72 (PDF p. 2), first paragraph, from the discussion with Selfridge through the example at twenty-four.",
+        "prior_credit": "Erdős reports that he and Selfridge investigated this barrier problem and found that twenty-four satisfies the bound. The 1980 survey explicitly restates the question with a larger endpoint."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $m$, let $d(m)$ be the number of its positive divisors.\n\nDoes there exist a positive integer $n>24$ such that every positive integer $m<n$ satisfies the following inequality?\n$$\nm+d(m)\\le n+2\n$$",
+          "title": "A divisor-count barrier beyond twenty-four (Erdős Problem 647)",
+          "value": "The quantified bound asks whether a single endpoint larger than twenty-four controls every smaller positive integer."
+        },
+        "zh": {
+          "statement": "对每个正整数 $m$，记 $d(m)$ 为它的正约数个数。\n\n是否存在正整数 $n>24$，使所有小于 $n$ 的正整数 $m$ 都满足下列不等式？\n$$\nm+d(m)\\le n+2\n$$",
+          "title": "大于二十四的约数计数屏障（埃尔德什第 647 题）",
+          "value": "量词要求同一个大于二十四的端点约束每个更小的正整数。"
+        }
+      }
+    }
+  }
 }
